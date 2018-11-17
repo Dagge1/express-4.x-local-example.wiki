@@ -12,4 +12,4 @@ Serialize user:
 nanon prvog logina serialize šalje u browser cookie id korisnika, na serveru se nalazi session sa podacima a u browser cookie samo sessionID, pomoću kojega će naći usera u session na serveru.
 
 Deserialize user:
-kod svakog slijedećeg pristupa stranici browser cookie sa requestom šalje sessionID koji služi da deserialize ponovo uspostavi req.user sa podacima usera
+kod svakog slijedećeg pristupa stranici browser cookie sa requestom šalje sessionID koji služi da deserialize ponovo uspostavi req.user sa podacima usera. Može se konfigurirati sa session: false, tako da svaki request na API provjerava id iznova umjesto da je user stalno logiran sa session. No uobičajeno je da session održava stalnu vezu usera sve do logouta kada se izvrši req.logout().
