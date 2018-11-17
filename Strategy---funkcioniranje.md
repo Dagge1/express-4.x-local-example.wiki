@@ -3,6 +3,6 @@ new Strategy() function konstruktor šalje callback funkciju sa 3 parametra: use
 POJAŠNJENJE za passport Strategy, funkcioniranje principa (functional programming):
 1) db.users.findByUsername() se izvrši i šalje username i callback funkciju sa placeholderima za dva parametra (err, user).
 
-2) u findByUsername() function definition vrijedi pravilo: prvo izvrši sve lokalno i onda pokreni dobiveni callback. Dakle funkcija prvo izvrši provjeru poslanog username i na osnovu toga returna primljeni callback zajedno sa parametrima (umjesto placeholdera err, user) koje je popunila sa lokalnim rezultatima.
+2) u findByUsername() function definition vrijedi pravilo: prvo izvrši sve lokalno i onda pokreni dobiveni callback. Dakle funkcija prvo izvrši provjeru poslanog username i na osnovu toga returna primljeni callback cb zajedno sa parametrima (umjesto placeholdera err, user) koje je popunila sa lokalnim rezultatima.
 
 3) na kraju glavna called funkcija koja je poslala username i callback, dobivene parametre iz tog callbacka koristi za svoje izračune. Konkretno koristi dobivene parametre (err, user).
