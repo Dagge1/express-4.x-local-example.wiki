@@ -5,4 +5,4 @@ POJAŠNJENJE za passport Strategy, funkcioniranje principa (functional programmi
 
 2) u findByUsername() function definition vrijedi pravilo: prvo izvrši sve lokalno i onda pokreni dobiveni callback. Dakle funkcija prvo izvrši provjeru poslanog username i na osnovu toga returna primljeni callback cb zajedno sa parametrima (umjesto placeholdera err, user) koje je popunila sa lokalnim rezultatima.
 
-3) na kraju glavna called funkcija koja je poslala username i callback, dobivene parametre iz tog callbacka koristi za svoje izračune. Konkretno koristi dobivene parametre (err, user) i returna cb (nije isti kao cb unutar findByUsername).
+3) na kraju glavna izvršena funkcija passport.use() koja je poslala username i callback cb, dobivene parametre iz tog callbacka koristi za svoje izračune. Konkretno koristi iz callbacka dobivene parametre (err, user) i returna cb (nije isti kao cb unutar findByUsername).
