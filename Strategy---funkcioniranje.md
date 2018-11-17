@@ -1,3 +1,5 @@
+new Strategy() function konstruktor šalje callback funkciju sa 3 parametra: username, password i callback cb(). Rezultat je cb(err, user) gdje je user iz findByUsername() dobiveni objekt sa userovim podacima (ako je err = null). Taj cb nije isti kao cb unutar findByUsername(), oboje su placeholderi za imena callback funkcija.
+
 POJAŠNJENJE za passport Strategy, funkcioniranje principa (functional programming):
 1) db.users.findByUsername() se izvrši i šalje username i callback funkciju sa placeholderima za dva parametra (err, user).
 
